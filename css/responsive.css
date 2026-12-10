@@ -1,0 +1,385 @@
+.Halaman-Judul-hero #download{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Nav-toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .Container {
+    width: calc(100% - 32px);
+    max-width: none;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 14px 18px;
+  }
+
+  .Navbar {
+    display: none;
+    position: absolute;
+    z-index: 1000;
+    top: calc(100% + 10px);
+    right: 0;
+    left: 0;
+    order: 4;
+    flex: none;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.65);
+    border-left: 1.5px solid rgba(255, 255, 255, 0.45);
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 50%, rgba(255, 255, 255, 0.09) 100%);
+    box-shadow:
+      0 12px 32px rgba(0, 0, 0, 0.28),
+      inset 0 1px 2px rgba(255, 255, 255, 0.55),
+      inset 0 -1px 2px rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px) saturate(190%) brightness(108%);
+    -webkit-backdrop-filter: blur(8px) saturate(190%) brightness(108%);
+  }
+
+  .Container.menu-open .Navbar {
+    display: block;
+    animation: nav-menu-in 180ms ease both;
+  }
+
+  .Nav-toggle {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    order: 3;
+    place-content: center;
+    gap: 5px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .Nav-toggle span {
+    display: block;
+    width: 19px;
+    height: 2px;
+    border-radius: 999px;
+    background: #f5fff8;
+    transition:
+      transform 180ms ease,
+      opacity 180ms ease;
+  }
+
+  .Container.menu-open .Nav-toggle span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .Container.menu-open .Nav-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .Container.menu-open .Nav-toggle span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .Container > .nav-download {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .Navbar ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .Navbar li {
+    min-width: 0;
+  }
+
+  .Navbar a {
+    justify-content: flex-start;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border-radius: 10px;
+  }
+
+  .Navbar a:hover,
+  .Navbar a:focus-visible {
+    background: rgba(89, 238, 145, 0.1);
+  }
+
+  .Navbar a::after {
+    display: none;
+  }
+
+  .Container-hero {
+    min-height: 78vh;
+    padding: 140px 36px 56px;
+  }
+
+  .Container-hero h1 {
+    font-size: clamp(46px, 7vw, 60px);
+    line-height: 1.2;
+  }
+
+  .Container-hero h2 {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .Container-gallerty {
+    padding: 52px 24px;
+  }
+
+  .Before-After-Grid {
+    gap: 18px;
+  }
+
+  .Before img,
+  .After img {
+    width: 100%;
+  }
+
+  .Container-gallery {
+    width: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  .Gallery-1,
+  .Gallery-2,
+  .Gallery-3,
+  .Gallery-4 {
+    width: min(90%, 1000px);
+  }
+
+  .Container-footer {
+    padding: 40px 6%;
+  }
+
+  .Footer-brand {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .Navigation,
+  .Footer-resources {
+    flex: 1 1 180px;
+  }
+}
+
+@keyframes nav-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-7px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .Container {
+    top: 10px;
+    width: calc(100% - 24px);
+    padding: 10px 13px;
+    gap: 10px 12px;
+    border-radius: 18px;
+  }
+
+  .Halaman-Judul h1 {
+    font-size: 18px;
+  }
+
+  .Container > .nav-download {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  .Navbar ul {
+    gap: 9px 15px;
+  }
+
+  .Navbar a {
+    gap: 4px;
+    font-size: 12px;
+  }
+
+  .Navbar a svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .Container-hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 138px 20px 48px;
+  }
+
+  .Container-hero h1 {
+    font-size: clamp(40px, 12vw, 56px);
+    line-height: 1.15;
+  }
+
+  .Container-hero h2 {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .Container-hero > .download-btn {
+    margin-top: 18px;
+    padding: 11px 20px;
+  }
+
+  .Container-hero > .Hero-Badges {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .Container-gallerty {
+    padding: 44px 18px;
+  }
+
+  .Halaman-judul-before-after {
+    margin-bottom: 26px;
+  }
+
+  .Halaman-judul-before-after h1 {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .Halaman-judul-before-after h2 {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .Before-After-Grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .Before,
+  .After {
+    width: 100%;
+  }
+
+  .LightBox img {
+    max-width: 94vw;
+    max-height: 78vh;
+  }
+
+  .LightBox button {
+    top: 14px;
+    right: 14px;
+  }
+
+  .Container-gallery {
+    padding: 0 18px;
+  }
+
+  .Judul h1 {
+    font-size: clamp(1.8rem, 9vw, 2.5rem);
+  }
+
+  .Kumpulan-Gallery {
+    gap: 18px;
+  }
+
+  .Gallery-1,
+  .Gallery-2,
+  .Gallery-3,
+  .Gallery-4 {
+    width: 100%;
+  }
+
+  .Container-faq {
+    padding: 56px 18px;
+  }
+
+  .FAQ-heading h2 {
+    font-size: clamp(1.7rem, 8vw, 2.2rem);
+  }
+
+  .FAQ-item summary {
+    gap: 12px;
+  }
+
+  .Container-footer {
+    padding: 34px 20px;
+    gap: 26px;
+  }
+
+  .Footer-brand,
+  .Navigation,
+  .Footer-resources {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .Footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px 20px;
+  }
+
+  .Footer-bottom p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .Container {
+    padding: 9px 10px;
+    gap: 9px 8px;
+  }
+
+  .Navbar ul {
+    gap: 8px 11px;
+  }
+
+  .Navbar a {
+    font-size: 11px;
+  }
+
+  .Navbar a svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .Container-hero {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .FAQ-item summary {
+    padding-right: 13px;
+    padding-left: 13px;
+  }
+
+  .FAQ-answer {
+    padding-right: 13px;
+    padding-left: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .Container.menu-open .Navbar {
+    animation: none;
+  }
+
+  .Nav-toggle span {
+    transition: none;
+  }
+}

@@ -1,0 +1,81 @@
+.Container-gallerty {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.Before {
+  grid-column: span 1;
+}
+
+.Before img,
+.After img {
+  width: 80%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  display: block;
+}
+
+.Before h1,
+.After h1 {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+.After {
+  grid-column: span 1;
+}
+
+.Halaman-judul-before-after {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.Halaman-judul-before-after h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.Halaman-judul-before-after h2 {
+  color: #94a3b8;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.Before-After-Grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  color: rgb(254, 254, 254);
+  justify-items: center;
+}
+
+.LightBox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.LightBox img {
+  max-width: 85%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.LightBox button {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  cursor: pointer;
+  border-radius: 30px;
+  background-color: #94a3b8;
+  border: none;
+}

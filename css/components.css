@@ -1,0 +1,14 @@
+.Hero-Badges{
+    margin-top: 25px;
+    display: flex;
+}
+
+.Container-hero > .Hero-Badges{
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+.Hero-Badges span{
+    display: inline-block;
+}
